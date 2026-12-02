@@ -1,0 +1,6 @@
+{
+  "name": "MAYRA AI",
+  "description": "Hands-free Android AI assistant powered by Gemini with Hey MAYRA wake word, thin RGB edge lighting, screen understanding, device control, and AI Coding Studio.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

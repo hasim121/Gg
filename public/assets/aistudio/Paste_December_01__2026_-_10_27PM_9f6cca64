@@ -1,0 +1,1053 @@
+MAYRA AI — ULTIMATE MASTER DEVELOPMENT, COMPLETE SYSTEM UPGRADE, CRASH FIX & ALWAYS-ON VOICE ASSISTANT
+
+PROJECT OBJECTIVE
+
+Upgrade, repair, complete and stabilize my existing MAYRA AI Android application into an advanced, fully functional, Google Assistant-style intelligent Android AI assistant powered by Google Gemini.
+
+This is an existing Android project with 13 previously completed development stages.
+
+I do NOT want a new application.
+
+I want the existing MAYRA AI application to become significantly more powerful while preserving its original architecture, functionality, design, database, navigation, features and completed development.
+
+The new system must provide:
+
+- Advanced Gemini AI intelligence.
+- Natural conversational voice interaction.
+- Always-on Hey MAYRA wake-word activation.
+- Background assistant functionality.
+- Beautiful thin RGB edge-light animations.
+- Android device control.
+- Application launching and management.
+- Screen understanding and visual intelligence.
+- Voice-controlled screen interaction.
+- Advanced AI Coding Studio.
+- Secure Gemini API configuration in Settings.
+- Reliable Android permission management.
+- Stable startup and crash-free operation.
+
+IMPORTANT: Implement real working functionality, not placeholder buttons, fake animations, simulated permissions or demonstration-only interfaces.
+
+---
+
+PART 1 — PRESERVE ALL EXISTING STAGES 1–13
+
+Before making any changes, inspect the entire existing project.
+
+Preserve all completed functionality from Stages 1–13.
+
+Stage 1–4: Existing Foundation and Authentication
+
+Preserve:
+
+- Existing Android project architecture.
+- Existing com.example namespace.
+- Existing application ID and signing configuration.
+- Gemini API authentication architecture.
+- AES-256-GCM encrypted local API key storage.
+- Android Keystore integration.
+- Room database.
+- Existing application navigation.
+- Existing UI and settings.
+- Existing authentication components.
+
+Stage 5: Advanced Gemini AI Brain
+
+Preserve:
+
+- MayraBrainContainer.
+- GeminiBrainEngine.
+- GeminiApiService.
+- GeminiSseParser.
+- ConversationContextManager.
+- TaskPlanner.
+- ToolRegistry.
+- ToolPermissionManager.
+- ToolDispatcher.
+- Streaming SSE chat.
+- Registered tool calling.
+- Bengali, English and mixed-language understanding.
+- Conversation history.
+- Context and token budgeting.
+
+Preserve all existing registered tools.
+
+Stage 6: Android Application Control
+
+Preserve:
+
+- ApplicationDiscoveryEngine.
+- PackageManager integration.
+- ApplicationLaunchEngine.
+- Installed application discovery.
+- Application information extraction.
+- App search, filtering and sorting.
+- Standard, Shizuku and Root capability detection.
+- DeviceControlScreen.
+- Application intelligence dashboard.
+- Multilingual application commands.
+
+Stage 7: Voice Assistant
+
+Preserve:
+
+- SpeechRecognitionEngine.
+- MayraTextToSpeechEngine.
+- VoiceConversationManager.
+- MayraVoiceForegroundService.
+- Bengali and English speech recognition.
+- Natural text-to-speech.
+- Voice speed and pitch controls.
+- Continuous conversation.
+- Pause, Resume and Stop Voice.
+- Microphone ON/OFF settings.
+- Voice output interruption.
+- Audio session management.
+
+Stage 8: Wake Word Detection
+
+Preserve:
+
+- WakePhraseMatcher.
+- WakeWordDspEngine.
+- WakeWordCoordinator.
+- Existing wake-word preferences.
+- Wake-word sensitivity settings.
+- Bengali and English wake-word matching.
+- Audio session management.
+- Battery awareness.
+- Existing foreground service integration.
+
+Stage 9: Speaker Authentication
+
+Preserve:
+
+- OnDeviceSpeakerEmbeddingExtractor.
+- SpeakerEnrollmentCoordinator.
+- EncryptedVoiceProfileStore.
+- SpeakerVerificationEngine.
+- AES-256-GCM voice profile encryption.
+- User consent.
+- Voice profile management.
+- Biometric authentication.
+- Speaker verification.
+
+Voice recognition alone must never authorize sensitive device actions.
+
+Stage 10: Shizuku Integration
+
+Preserve:
+
+- ShizukuBinderManager.
+- ShizukuServiceAdapter.
+- Official Shizuku API.
+- ShizukuPermissionManager.
+- RestrictedShizukuCommandExecutor.
+- ShizukuManagementScreen.
+- Existing diagnostics and audit logging.
+
+Stage 11: Root Integration
+
+Preserve:
+
+- RootSessionManager.
+- AndroidSuProcessAdapter.
+- RootExecutionEngine.
+- RootCapabilityProvider.
+- MAYRA ROOT MASTER.
+- READ_ONLY, CONTROLLED and ADVANCED modes.
+- RestrictedRootCommandId.
+- User confirmation.
+- Execution audit logs.
+- Root-to-Shizuku-to-Standard fallback.
+
+Never execute arbitrary AI-generated shell commands.
+
+Stage 12: Screen Understanding
+
+Preserve:
+
+- ScreenOcrEngine.
+- ScreenRedactionEngine.
+- ScreenCaptureController.
+- MayraScreenCaptureService.
+- ScreenVisualIntelligenceCoordinator.
+- Google ML Kit OCR.
+- MediaProjection.
+- ScreenUnderstandingTool.
+- LiveScreenDashboard.
+- Screen sharing and consent controls.
+- Password and OTP redaction.
+- FLAG_SECURE protection.
+
+Stage 13: AI Coding Studio
+
+Preserve:
+
+- CodingStudioViewModel.
+- CodingStudioPanels.
+- CodingStudioScreen.
+- CodeEditorOperations.
+- SyntaxHighlighter.
+- ProjectTemplateGenerator.
+- WorkspaceStorageAndZipEngine.
+- AndroidSafProjectBridge.
+- CodeValidationEngine.
+- AiCodingEngine.
+- Existing 13 supported code formats.
+- Project import/export.
+- ZIP and SAF integration.
+- Undo/redo.
+- Code generation and review.
+- AI-assisted debugging.
+
+Do not remove or downgrade any existing functionality.
+
+---
+
+PART 2 — CRITICAL STARTUP CRASH FIX
+
+The current MAYRA AI application has experienced an immediate startup crash.
+
+Android displays:
+
+"MAYRA AI closed because this app has a bug."
+
+This must be investigated before implementing new features.
+
+Inspect:
+
+- Application initialization.
+- MainActivity.
+- Dependency injection.
+- MayraBrainContainer.
+- Room database.
+- DataStore.
+- Gemini initialization.
+- Android Keystore.
+- Voice services.
+- Wake-word initialization.
+- Shizuku initialization.
+- Root initialization.
+- Screen capture initialization.
+- Coding Studio initialization.
+- Navigation and ViewModels.
+
+Requirements:
+
+1. Obtain actual crash diagnostics wherever possible.
+2. Identify the original exception.
+3. Find the exact failing class and method.
+4. Fix the underlying cause.
+5. Prevent optional hardware features from crashing the entire application.
+6. Ensure fresh installations initialize correctly.
+7. Ensure missing permissions do not cause startup crashes.
+8. Ensure unavailable Root and Shizuku services are handled safely.
+9. Ensure missing Gemini credentials do not crash startup.
+10. Ensure database migrations work correctly.
+
+Do not hide exceptions with generic try-catch blocks.
+
+Do not claim the crash is fixed just because the application compiles.
+
+The application must successfully open and reach its main dashboard.
+
+---
+
+PART 3 — COMPLETE GEMINI API AUTHENTICATION REBUILD
+
+The current API authentication screen displays:
+
+"Invalid Gemini API key format. Keys should be at least 20 valid characters without symbols."
+
+Both newly generated and previously working API keys have been rejected.
+
+Investigate and fix the actual problem.
+
+Inspect:
+
+- Gemini API key validation.
+- SecureApiKeyStore.
+- AES-256-GCM encryption.
+- AndroidKeyStore.
+- DataStore.
+- GeminiApiService.
+- GeminiBrainEngine.
+- API request headers.
+- Model discovery.
+- Authentication response handling.
+
+Important validation requirements
+
+- Do not impose an arbitrary minimum-length or no-symbol rule.
+- Treat the API key as an opaque credential.
+- Remove accidental leading/trailing whitespace.
+- Never truncate, lowercase or modify the original key.
+- Reject empty credentials.
+- Never expose credentials in Logcat.
+
+Real Gemini authentication
+
+Use the official Google Gemini Developer API.
+
+Use:
+
+https://generativelanguage.googleapis.com/v1beta/
+
+Use the correct authentication header:
+
+x-goog-api-key
+
+Implement real server-side verification using the official models endpoint.
+
+Distinguish:
+
+- Invalid credentials.
+- Permission restrictions.
+- API configuration errors.
+- Model availability errors.
+- HTTP 429 quota errors.
+- Network failures.
+- Request timeouts.
+
+Never display INVALID KEY for every possible failure.
+
+Model selection
+
+Support:
+
+- Gemini 2.5 Flash.
+- Gemini 2.5 Pro.
+- Other compatible models returned by the official model catalog.
+
+Fetch available models dynamically.
+
+Verify generateContent support.
+
+Preserve the user's selected model.
+
+Never silently change models.
+
+---
+
+PART 4 — MOVE GEMINI API KEY TO SETTINGS
+
+IMPORTANT UI CHANGE:
+
+Remove the existing Gemini API authentication/login page as a mandatory startup screen.
+
+The MAYRA AI application should open its main interface without requiring API authentication first.
+
+Move Gemini API configuration into:
+
+Settings → AI Configuration → Gemini API
+
+Create a complete API management interface.
+
+Features:
+
+1. Add API Key.
+2. Edit API Key.
+3. Replace API Key.
+4. Delete API Key.
+5. Test API Connection.
+6. Authentication Status.
+7. Select Gemini Model.
+8. Refresh Model Catalog.
+9. Display quota and network errors when available.
+10. Securely store multiple user-managed keys if supported.
+
+Use encrypted local storage.
+
+Never display the complete saved API key by default.
+
+Provide a direct link to Google's official AI Studio where users can create their own API keys.
+
+If the API key is missing, MAYRA should still open and show a clear AI configuration message.
+
+After successful authentication, enable Gemini-powered functionality.
+
+---
+
+PART 5 — ULTIMATE ALWAYS-ON HEY MAYRA ASSISTANT
+
+THIS IS THE MOST IMPORTANT NEW FEATURE.
+
+Transform MAYRA into a Google Assistant-style hands-free Android assistant.
+
+The user should be able to say:
+
+"Hey MAYRA"
+
+or
+
+"হেই মায়রা"
+
+MAYRA should recognize the wake phrase and activate automatically.
+
+Wake-word architecture
+
+Implement a reliable on-device wake-word detection system.
+
+Integrate:
+
+- WakePhraseMatcher.
+- WakeWordDspEngine.
+- WakeWordCoordinator.
+- VoiceConversationManager.
+- MayraVoiceForegroundService.
+- SpeechRecognitionEngine.
+
+Support:
+
+- Hey MAYRA.
+- Hello MAYRA.
+- MAYRA.
+- হেই মায়রা।
+- হ্যালো মায়রা।
+- মায়রা।
+
+Support Bengali, English and mixed-language speech.
+
+Allow users to configure:
+
+- Wake-word ON/OFF.
+- Wake-word sensitivity.
+- Preferred language.
+- Voice response.
+- Continuous listening.
+- Battery-aware listening.
+
+Background operation
+
+MAYRA must continue working when:
+
+- The user presses Home.
+- The user switches to another application.
+- The user removes MAYRA from the recent-apps screen.
+- The MAYRA interface is no longer visible.
+
+Use an appropriately declared microphone foreground service with a persistent notification and an immediate Stop control.
+
+Where supported, integrate Android's VoiceInteractionService and default digital assistant role.
+
+Investigate device-specific limitations.
+
+Do not promise unrestricted microphone access after force-stop, reboot or OS termination.
+
+Provide user-controlled startup and recovery options where Android permits them.
+
+Do not secretly record or continuously upload microphone audio.
+
+Wake-word detection should run locally wherever possible. Send recognized commands to Gemini only after activation and with appropriate user consent.
+
+Voice activation sequence
+
+Expected workflow:
+
+1. User says "Hey MAYRA".
+2. Local wake-word engine detects the phrase.
+3. Wake-word confidence is validated.
+4. MAYRA activates.
+5. RGB edge lighting appears.
+6. Assistant listening animation begins.
+7. Speech recognition captures the user's command.
+8. Gemini processes the command.
+9. MAYRA generates a natural voice response.
+10. MAYRA speaks the response.
+11. MAYRA returns to its listening state if continuous conversation is enabled.
+
+Prevent duplicate wake-word activations.
+
+Allow voice interruption.
+
+Provide immediate Stop Listening and Stop Assistant controls.
+
+---
+
+PART 6 — PREMIUM THIN RGB EDGE LIGHTING
+
+Create a beautiful futuristic RGB edge-light effect around the phone display.
+
+This is another highest-priority feature.
+
+When the user says "Hey MAYRA", the RGB effect should activate automatically.
+
+Visual design
+
+The RGB lighting must be:
+
+- Extremely thin.
+- Smooth.
+- Elegant.
+- Futuristic.
+- Transparent.
+- Lightweight.
+- Animated.
+- Not excessively bright.
+- Not thick or dark.
+
+Use a subtle RGB gradient containing:
+
+- Cyan.
+- Electric Blue.
+- Purple.
+- Magenta.
+- Occasional subtle pink.
+
+Edge animation
+
+Create four-sided screen-edge lighting.
+
+The animation should travel smoothly around the screen perimeter.
+
+Requirements:
+
+- Very thin illuminated borders.
+- Soft RGB glow.
+- Smooth moving light particles.
+- Rounded screen corners.
+- No thick frames.
+- No solid dark overlay.
+- No obstruction of application content.
+- No noticeable UI lag.
+- Low battery consumption.
+
+RGB assistant states
+
+Implement different lighting states:
+
+1. IDLE: RGB disabled or minimal ambient animation.
+2. WAKE DETECTED: Quick activation animation.
+3. LISTENING: Cyan moving edge animation.
+4. THINKING: Purple and blue flowing animation.
+5. SPEAKING: Smooth synchronized RGB pulse.
+6. ERROR: Subtle red notification.
+7. STOPPED: Smooth fade-out.
+
+The RGB effect must activate immediately after successful wake-word detection.
+
+Android implementation
+
+Investigate the most compatible overlay implementation.
+
+Use SYSTEM_ALERT_WINDOW only with explicit user permission where necessary.
+
+Use appropriate lifecycle management.
+
+Respect Android background restrictions.
+
+Do not attempt to display over FLAG_SECURE content or protected system surfaces.
+
+Provide a master RGB ON/OFF switch and animation customization in Settings.
+
+---
+
+PART 7 — COMPLETE NATURAL HUMAN-LIKE AI CONVERSATION
+
+MAYRA must become an intelligent conversational assistant.
+
+The user should be able to discuss almost any general topic.
+
+Implement:
+
+- Natural Bengali conversations.
+- Natural English conversations.
+- Mixed Bengali-English conversations.
+- Context-aware conversations.
+- Follow-up questions.
+- Detailed explanations.
+- General knowledge.
+- Technical troubleshooting.
+- Mathematical reasoning.
+- Programming assistance.
+- Problem solving.
+- Creative assistance.
+- Step-by-step instructions.
+
+MAYRA should remember the relevant conversation context within its configured privacy and storage settings.
+
+It should understand references to earlier messages.
+
+Example:
+
+User: MAYRA, আমার ফোনে কী সমস্যা হচ্ছে?
+
+MAYRA: কী সমস্যা হচ্ছে বলুন।
+
+User: স্ক্রিনটা দেখো।
+
+MAYRA: আপনার অনুমতিতে স্ক্রিনটি বিশ্লেষণ করছি।
+
+User: এবার বলো কী করতে হবে।
+
+MAYRA: স্ক্রিনের তথ্য অনুযায়ী সমস্যাটি ব্যাখ্যা করছি।
+
+Use Gemini streaming responses for natural conversation.
+
+Support interruption, pause, resume and stop.
+
+Avoid repetitive robotic answers.
+
+---
+
+PART 8 — ADVANCED ANDROID PHONE CONTROL
+
+MAYRA should work as a powerful Android device assistant.
+
+Implement safe and properly permissioned Android actions.
+
+Application control
+
+Voice commands should support:
+
+- Open YouTube.
+- Open WhatsApp.
+- Open Settings.
+- Open Camera.
+- Open Gallery.
+- Open Phone.
+- Open Messages.
+- Open installed applications.
+- Search installed applications.
+- Get application information.
+
+Support Bengali and English command variations.
+
+Device information
+
+Support:
+
+- Battery information.
+- Storage information.
+- Device model.
+- Android version.
+- Network connection status.
+- Available system information.
+- Application information.
+
+Device actions
+
+Where Android APIs permit, support:
+
+- Opening system settings.
+- Opening notification settings.
+- Opening accessibility settings.
+- Opening battery settings.
+- Opening Wi-Fi settings.
+- Opening Bluetooth settings.
+- Controlling permitted media playback.
+- Managing supported volume actions.
+- Starting supported system activities.
+
+For privileged operations, use the existing Standard, Shizuku and Root capability architecture.
+
+Never bypass Android security restrictions.
+
+Sensitive operations require explicit confirmation.
+
+---
+
+PART 9 — ADVANCED SCREEN UNDERSTANDING AND TOUCH CONTROL
+
+MAYRA must be able to understand the user's current phone screen.
+
+Example voice commands:
+
+- "MAYRA, আমার স্ক্রিনটা দেখো।"
+- "এই স্ক্রিনে কী লেখা আছে?"
+- "এখানে কয়টি অপশন আছে?"
+- "দুই নম্বর লাইনে কী লেখা?"
+- "এই বাটনটি কোথায়?"
+- "এই অপশনে ক্লিক করো।"
+- "এখানে কী সমস্যা হচ্ছে?"
+
+Screen intelligence
+
+Use the existing:
+
+- MediaProjection.
+- ScreenCaptureController.
+- ScreenOcrEngine.
+- ScreenRedactionEngine.
+- ScreenVisualIntelligenceCoordinator.
+- ScreenUnderstandingTool.
+
+Support:
+
+- Screen OCR.
+- UI element detection.
+- Button identification.
+- Text extraction.
+- Error identification.
+- Screen explanations.
+- Visual question answering.
+- Context-aware navigation assistance.
+
+Screen interaction
+
+Integrate Android AccessibilityService with explicit user authorization.
+
+Support appropriate actions:
+
+- Find visible UI elements.
+- Read accessibility node information.
+- Click permitted UI elements.
+- Scroll.
+- Navigate.
+- Enter text into user-selected fields.
+- Return to previous screens.
+- Execute confirmed interface actions.
+
+For screen capture, use the Android MediaProjection consent flow.
+
+Do not attempt to bypass FLAG_SECURE, biometric gates, password protections or protected application interfaces.
+
+Never automatically submit payments, passwords, OTPs or sensitive transactions.
+
+Require confirmation for sensitive actions.
+
+Provide a visible screen-control status indicator and an immediate Stop Control button.
+
+---
+
+PART 10 — COMPLETE AND ACCESSIBLE PERMISSION MANAGEMENT
+
+Create a dedicated:
+
+Settings → Permissions & Background Access
+
+Dashboard.
+
+Display every required permission with its real current status.
+
+Microphone
+
+- RECORD_AUDIO.
+- Microphone foreground service eligibility.
+- Runtime microphone authorization.
+- Background microphone service status.
+
+Notifications
+
+- POST_NOTIFICATIONS.
+- Persistent assistant notification.
+- Assistant activation status.
+
+Accessibility
+
+- Accessibility service installation status.
+- Enabled/disabled status.
+- Direct Android Accessibility Settings launcher.
+
+Screen capture
+
+- MediaProjection consent.
+- Active screen-sharing status.
+- Stop Sharing action.
+
+Overlay
+
+- SYSTEM_ALERT_WINDOW status.
+- RGB edge-light overlay availability.
+
+Battery
+
+- Battery Saver status.
+- Background restriction status.
+- Battery optimization settings launcher.
+
+Other permissions
+
+Only request permissions genuinely required by implemented features.
+
+Examples:
+
+- Bluetooth permissions when required.
+- Camera permission when required.
+- Notification listener access only if a feature genuinely requires it.
+- Exact alarms only if a feature genuinely requires them.
+
+IMPORTANT:
+
+Android permissions must be granted by the user through the appropriate Android system interfaces.
+
+Do not fake permission status.
+
+Do not silently enable restricted permissions.
+
+Do not repeatedly interrupt the user.
+
+Provide clear explanations for each permission.
+
+Where a permission supports an Always Allow option, explain how the user can enable it.
+
+---
+
+PART 11 — VOICE ASSISTANT RESPONSE ENGINE
+
+Make MAYRA's voice assistant reliable.
+
+Requirements:
+
+- Natural Bengali voice.
+- Natural English voice.
+- Automatic language detection.
+- Configurable speaking speed.
+- Configurable pitch.
+- Available system voice selection.
+- Streaming response playback.
+- Sentence-based speech output.
+- Immediate Stop Speaking.
+- Voice interruption.
+- Continuous follow-up conversation.
+- Audio focus management.
+
+Use the existing Android SpeechRecognizer and TextToSpeech infrastructure.
+
+Gracefully handle unavailable offline language packs.
+
+Provide a voice diagnostics screen.
+
+---
+
+PART 12 — ADVANCED SETTINGS DASHBOARD
+
+Preserve the existing MAYRA design while improving Settings.
+
+Add these sections:
+
+1. Gemini AI Configuration.
+2. API Key Management.
+3. Gemini Model Selection.
+4. Voice Assistant Settings.
+5. Always-On Wake Word.
+6. RGB Edge Lighting.
+7. Screen Understanding.
+8. Accessibility Control.
+9. Permissions Dashboard.
+10. Background Service Status.
+11. Battery Optimization.
+12. Shizuku Management.
+13. Root Management.
+14. Speaker Authentication.
+15. AI Coding Studio.
+16. Privacy and Security.
+17. Diagnostics and Logs.
+
+All settings must persist after application restart.
+
+---
+
+PART 13 — PERFORMANCE AND STABILITY
+
+The application must be optimized for real Android phones.
+
+Pay particular attention to Samsung Galaxy A14 5G compatibility.
+
+Requirements:
+
+- Avoid memory leaks.
+- Avoid unnecessary background services.
+- Avoid duplicate microphone sessions.
+- Avoid multiple wake-word engines.
+- Avoid excessive CPU usage.
+- Avoid unnecessary network requests.
+- Avoid excessive database queries.
+- Avoid blocking the main thread.
+- Optimize animations.
+- Use lifecycle-aware components.
+- Handle Android 14, 15 and 16 restrictions.
+
+The application must remain responsive.
+
+Do not sacrifice existing functionality to improve performance.
+
+---
+
+PART 14 — SECURITY AND PRIVACY
+
+Implement:
+
+- AES-256-GCM encrypted API key storage.
+- Android Keystore protection.
+- Encrypted local speaker profiles.
+- Secure API communication.
+- Sensitive screen-content redaction.
+- Password and OTP protection.
+- Explicit screen-sharing consent.
+- Explicit microphone controls.
+- Accessibility disclosure.
+- Privileged operation confirmation.
+- Execution audit logging.
+
+Never log:
+
+- Gemini API keys.
+- Passwords.
+- OTPs.
+- Authentication tokens.
+- Private voice recordings.
+- Sensitive screen contents.
+
+Never upload raw microphone recordings or screen captures without explicit user consent.
+
+---
+
+PART 15 — TESTING AND VERIFICATION
+
+Do not stop after writing code.
+
+Run the complete available verification suite.
+
+Build verification
+
+Run:
+
+- KSP compilation.
+- Kotlin compilation.
+- Android debug compilation.
+- Existing JVM unit tests.
+- New targeted unit tests.
+
+Gemini testing
+
+Test:
+
+- New API key.
+- Existing API key.
+- Incorrect API key.
+- Empty API key.
+- Encrypted key persistence.
+- Key reload after restart.
+- Gemini 2.5 Flash.
+- Gemini 2.5 Pro.
+- Model catalog refresh.
+- Quota errors.
+- Network failures.
+
+Voice testing
+
+Test:
+
+- Hey MAYRA detection.
+- Bengali wake phrase.
+- English wake phrase.
+- Microphone ON/OFF.
+- Background assistant lifecycle.
+- Foreground service.
+- Speech recognition.
+- TTS output.
+- Voice interruption.
+- Continuous conversation.
+
+RGB testing
+
+Test:
+
+- RGB activation after wake word.
+- Four-sided edge animation.
+- Thin border rendering.
+- Listening animation.
+- Thinking animation.
+- Speaking animation.
+- Stop and fade-out.
+- Battery usage.
+
+Screen testing
+
+Test:
+
+- Screen capture consent.
+- OCR.
+- UI element extraction.
+- Sensitive information redaction.
+- Accessibility authorization.
+- Click and scroll actions.
+- Screen-sharing shutdown.
+
+Installation testing
+
+Verify:
+
+- Fresh installation.
+- First application launch.
+- Restart.
+- Missing API key.
+- Missing microphone permission.
+- Missing Accessibility permission.
+- Missing Shizuku.
+- Missing Root.
+- Background operation.
+
+Physical-device-only functionality must be identified separately when the build environment cannot verify it.
+
+---
+
+PART 16 — FINAL APK AND PROJECT OUTPUT
+
+After completing implementation and verification:
+
+1. Build the actual installable debug APK.
+2. Verify the APK output exists.
+3. Report the APK location.
+4. Preserve the existing signing configuration.
+5. Do not fabricate test results.
+6. Do not claim hardware testing without actual device verification.
+7. Do not leave incomplete placeholder implementations.
+
+Preserve all original source files and project structure.
+
+---
+
+FINAL NON-NEGOTIABLE INSTRUCTIONS
+
+1. This is an existing MAYRA AI project, not a new project.
+2. Preserve 100% of Stages 1–13.
+3. Fix the original startup crash.
+4. Fix the Gemini API authentication problem.
+5. Move API Key configuration into Settings.
+6. Implement a genuinely functional Hey MAYRA wake-word system.
+7. Implement background assistant functionality within Android's supported restrictions.
+8. Implement thin, smooth RGB edge lighting.
+9. Implement natural Bengali and English voice conversation.
+10. Implement Android application and device control.
+11. Implement consent-based screen understanding and accessibility interaction.
+12. Preserve the existing AI Coding Studio.
+13. Preserve all existing databases and user settings.
+14. Do not remove existing features.
+15. Do not introduce fake functionality.
+16. Do not bypass Android security or permission restrictions.
+17. Do not claim features work without verification.
+
+EXECUTION STRATEGY
+
+First inspect the entire existing project and establish a baseline.
+
+Then repair existing startup and authentication defects.
+
+After that, implement the requested assistant upgrades using the existing architecture.
+
+Do not skip stages.
+
+Do not overwrite working components unnecessarily.
+
+Do not start unrelated new features.
+
+If a feature requires hardware or OS capabilities unavailable in the development environment, implement its supported integration, explain the limitation and provide a real-device testing requirement.
+
+At completion, provide a detailed implementation report containing:
+
+- Existing defects discovered.
+- Actual root causes.
+- Fixes implemented.
+- New features implemented.
+- Files created.
+- Files modified.
+- Compilation results.
+- Unit test results.
+- APK location.
+- Features verified on physical hardware.
+- Remaining limitations.
+
+ULTIMATE GOAL: MAYRA AI must become a stable, intelligent, natural-speaking, hands-free Android AI assistant that can be activated by saying "HEY MAYRA", display beautiful thin RGB lighting around the phone screen, understand voice commands, answer questions using Gemini, understand the user's screen and perform authorized Android actions.

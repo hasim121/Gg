@@ -1,0 +1,15 @@
+<resources>
+    <string name="app_name">MAYRA AI</string>
+    <string name="accessibility_service_label">MAYRA AI Screen Assistant</string>
+    <string name="accessibility_service_description">Allows MAYRA AI to read visible UI labels and perform user-confirmed taps, scrolls, or navigation when explicitly requested. Passwords, OTPs, and secure screens are automatically excluded.</string>
+    <string name="nav_assistant">Assistant</string>
+    <string name="nav_device">Device</string>
+    <string name="nav_screen">Screen</string>
+    <string name="nav_studio">Studio</string>
+    <string name="nav_settings">Settings</string>
+    <string name="voice_channel_name">MAYRA Always-On Assistant</string>
+    <string name="screen_channel_name">MAYRA Screen Understanding</string>
+    <string name="stop_listening">Stop Listening</string>
+    <string name="stop_assistant">Stop Assistant</string>
+    <string name="stop_sharing">Stop Sharing</string>
+</resources>
